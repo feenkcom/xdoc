@@ -10,13 +10,13 @@ BaselineOfXdocClientMinimal >> baseline: spec [
 	spec for: #'common' do: [
 		spec
 			baseline: 'Xdoc' with: [
-				spec repository: 'github://feenkcom/xdoc:v0.9.111/src' ].
+				spec repository: 'github://feenkcom/xdoc:v0.9.112/src' ].
 		spec
 			baseline: 'GToolkitExamples' with: [
-				spec repository: 'github://feenkcom/gtoolkit-examples:v0.8.167/src' ].
+				spec repository: 'github://feenkcom/gtoolkit-examples:v0.8.168/src' ].
 		spec
 			baseline: 'GToolkitExamplesZinc' with: [
-				spec repository: 'github://feenkcom/gtoolkit-examples:v0.8.167/src' ].
+				spec repository: 'github://feenkcom/gtoolkit-examples:v0.8.168/src' ].
 
 		spec package: 'XDoc-Client' with: [
 			spec requires: #(#Xdoc #GToolkitExamples #GToolkitExamplesZinc) ].
